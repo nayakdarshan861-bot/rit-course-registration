@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registered Students | CourseHub</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="config.js"></script>
+  <script defer src="courses-data.js"></script>
+  <script defer src="main.js"></script>
+  <script defer src="students.js"></script>
+</head>
+
+<body>
+
+<div id="progress"></div>
+
+<header>
+  <div class="nav wrap">
+    <a class="brand" href="index.html">
+      <span class="logo">✦</span> CourseHub
+    </a>
+
+    <button id="menu" aria-label="Toggle navigation"
+      aria-expanded="false">☰</button>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="courses.html">Courses</a>
+      <a href="departments.html">Departments</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="register.html">Registration</a>
+      <a href="students.html" aria-current="page">Students</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="pagehero">
+    <div class="wrap">
+      <span class="eyebrow">COURSEHUB / STUDENTS</span>
+      <h1>Registered Students</h1>
+      <p>View student course registration details.</p>
+    </div>
+  </section>
+
+  <section class="section wrap">
+
+    <div class="panel">
+
+      <h2>Student Registration Details</h2>
+
+      <div class="toolbar">
+
+        <input
+          type="text"
+          id="studentSearch"
+          placeholder="Search student name">
+
+        <select id="studentFilter">
+          <option value="">All Courses</option>
+        </select>
+
+        <button id="refresh" class="btn">
+          Refresh
+        </button>
+
+      </div>
+
+      <p id="studentStatus" role="status"></p>
+
+      <p id="total"></p>
+
+      <div class="tablewrap">
+        <table>
+
+          <thead>
+            <tr>
+              <th>Reference</th>
+              <th>Student Name</th>
+              <th>Email</th>
+              <th>Course</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+
+          <tbody id="studentRows"></tbody>
+
+        </table>
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+
+    <div>
+      <h2>✦ CourseHub</h2>
+      <p>Explore skills. Build your future.</p>
+    </div>
+
+    <div>
+      <a href="courses.html">Explore Courses</a> ·
+      <a href="register.html">Register</a> ·
+      <a href="contact.html">Contact</a>
+    </div>
+
+  </div>
+
+  <div class="wrap muted">
+    CourseHub · Student project · Sample educational portal
+  </div>
+
+</footer>
+
+<button id="top" aria-label="Back to top">↑</button>
+
+</body>
+</html>
